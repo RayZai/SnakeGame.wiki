@@ -1,10 +1,10 @@
 # Welcome to the SnakeGame wiki!
 
 ## List of Functional Issues
--new food position can be in front of the snake element after the snake eat the food
--snake will go to new line if snake go to last position on the console
+* new food position can be in front of the snake element after the snake eat the food
+* snake will go to new line if snake go to last position on the console
 
 ## Extension feature
--replay button
--display in game scoreboard
--width and height should be the same
+* replay button
+* display in game scoreboard
+* width and height should be the same

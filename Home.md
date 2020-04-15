@@ -9,3 +9,4 @@ provide comment for respective method
 * replay button
 * display in game scoreboard
 * width and height should be the same
+* time tracker on how long the game was played

@@ -1,6 +1,6 @@
 # Welcome to the SnakeGame wiki!
 ## Changes to file
-provide comment for respective method
+1. Comments are provided for each part of the code
 ## List of Functional Issues
 * new food position can be in front of the snake element after the snake eat the food
 * snake will go to new line if snake go to last position on the console

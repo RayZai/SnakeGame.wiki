@@ -3,4 +3,4 @@
 ## List of Functional Issues
 
 
-## Game Bugs
+## Extension feature

@@ -1,6 +1,6 @@
 # Welcome to the SnakeGame wiki!
 ## Changes to file
-1. Comments are provided for each part of the code
+1. Comments are provided for each part of the code describing what does that particular part do
 ## List of Functional Issues
 1.  New obstacle position might spawn in the same position of food when it was eaten which lead the player to lose instantly.
 2.  Snake will go to a new line if snake go to bottom right on the console

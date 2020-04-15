@@ -2,8 +2,8 @@
 ## Changes to file
 1. Comments are provided for each part of the code
 ## List of Functional Issues
-* new food position can be in front of the snake element after the snake eat the food
-* snake will go to new line if snake go to last position on the console
+1.  New obstacle position might spawn in the same position of food when it was eaten which lead the player to lose instantly.
+2.  Snake will go to a new line if snake go to bottom right on the console
 
 ## Extension feature
 * replay button
